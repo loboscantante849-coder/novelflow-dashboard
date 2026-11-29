@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28T21:54:33Z",
+  "last_updated": "2026-11-29T03:19:22Z",
   "date_range": {
     "from": "2026-02-01",
-    "to": "2026-11-27"
+    "to": "2026-11-28"
   },
-  "total_ad_ids": 2851,
+  "total_ad_ids": 2866,
   "mapped_ad_ids": 478,
-  "unmapped_ad_ids": 2373,
+  "unmapped_ad_ids": 2388,
   "ad_ids": {
     "6912db8f2f6a6207884b6fe3": {
       "ad_id": "6912db8f2f6a6207884b6fe3",
@@ -4382,8 +4382,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 30.0,
-        "active_uv": 4.0,
+        "pull_uv": 31.0,
+        "active_uv": 5.0,
         "new_uv": 4.0,
         "d0_income": 0.51,
         "d7_income": 0.0,
@@ -4400,12 +4400,21 @@
           "new_uv": 4.0,
           "d14_income": 6.01,
           "dn_income": 9.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-02-10",
-      "last_seen": "2026-02-10",
+      "last_seen": "2026-11-27",
       "source_mix": {
-        "putreport": 100.0
+        "putreport": 50.0,
+        "codefunnel": 50.0
       }
     },
     "692fa1480c2cb1202df741d4": {
@@ -12927,8 +12936,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 1213.0,
-        "active_uv": 416.0,
+        "pull_uv": 1215.0,
+        "active_uv": 418.0,
         "new_uv": 79.0,
         "d0_income": 297.17,
         "d7_income": 0.0,
@@ -14737,13 +14746,21 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-03-17",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
-        "putreport": 12.0,
-        "codefunnel": 88.0
+        "putreport": 11.9,
+        "codefunnel": 88.1
       }
     },
     "69a6e9e2d67993625c4d2fca": {
@@ -25376,7 +25393,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 7.0,
+        "pull_uv": 8.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -25442,10 +25459,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-01",
-      "last_seen": "2026-07-09",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -28511,8 +28536,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 60.0,
-        "active_uv": 17.0,
+        "pull_uv": 62.0,
+        "active_uv": 19.0,
         "new_uv": 3.0,
         "d0_income": 0.24,
         "d7_income": 0.0,
@@ -28841,10 +28866,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 2.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-01",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -28858,9 +28891,9 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 40.0,
-        "active_uv": 7.0,
-        "new_uv": 1.0,
+        "pull_uv": 41.0,
+        "active_uv": 8.0,
+        "new_uv": 2.0,
         "d0_income": 2.9,
         "d7_income": 0.0,
         "d14_income": 2.98,
@@ -29036,10 +29069,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 1.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-01",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -35642,8 +35683,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 44.0,
-        "active_uv": 10.0,
+        "pull_uv": 45.0,
+        "active_uv": 11.0,
         "new_uv": 2.0,
         "d0_income": 5.3,
         "d7_income": 0.0,
@@ -35916,10 +35957,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-03",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -37651,8 +37700,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 35.0,
-        "active_uv": 8.0,
+        "pull_uv": 36.0,
+        "active_uv": 9.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -37749,10 +37798,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-05",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -41503,8 +41560,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 234.0,
-        "active_uv": 26.0,
+        "pull_uv": 235.0,
+        "active_uv": 27.0,
         "new_uv": 1.0,
         "d0_income": 4.06,
         "d7_income": 0.0,
@@ -42049,10 +42106,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-08",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -43654,7 +43719,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 2.0,
+        "pull_uv": 3.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -43680,10 +43745,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-05-10",
-      "last_seen": "2026-05-25",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -75180,7 +75253,7 @@
       "book_name": "The Shadow Of A Luna",
       "book_id": "68108bb8765fa41d3cb61a4f",
       "stats": {
-        "pull_uv": 355.0,
+        "pull_uv": 356.0,
         "active_uv": 48.0,
         "new_uv": 2.0,
         "d0_income": 17.58,
@@ -75470,10 +75543,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-06-10",
-      "last_seen": "2026-08-22",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -102475,7 +102556,7 @@
       "book_name": "Invisible To Her Bully",
       "book_id": "68c998aa316482b0ec5277a2",
       "stats": {
-        "pull_uv": 729.0,
+        "pull_uv": 731.0,
         "active_uv": 245.0,
         "new_uv": 13.0,
         "d0_income": 226.45,
@@ -103597,10 +103678,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-07-08",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -123810,7 +123899,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 2.0,
+        "pull_uv": 3.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -123836,10 +123925,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-08-07",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -137816,8 +137913,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 33.0,
-        "active_uv": 17.0,
+        "pull_uv": 34.0,
+        "active_uv": 18.0,
         "new_uv": 11.0,
         "d0_income": 1.17,
         "d7_income": 0.0,
@@ -138002,10 +138099,18 @@
           "new_uv": 1.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-08-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -178348,8 +178453,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 21.0,
-        "active_uv": 1.0,
+        "pull_uv": 22.0,
+        "active_uv": 2.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -178406,10 +178511,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-10-15",
-      "last_seen": "2026-10-22",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -183709,8 +183822,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 56.0,
-        "active_uv": 6.0,
+        "pull_uv": 57.0,
+        "active_uv": 7.0,
         "new_uv": 0.0,
         "d0_income": 0.12,
         "d7_income": 0.0,
@@ -183783,10 +183896,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-10-23",
-      "last_seen": "2026-10-30",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -184727,8 +184848,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 138.0,
-        "active_uv": 84.0,
+        "pull_uv": 141.0,
+        "active_uv": 86.0,
         "new_uv": 57.0,
         "d0_income": 1.55,
         "d7_income": 0.0,
@@ -185001,10 +185122,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 3.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -192471,10 +192600,10 @@
         "new_uv": 0.0,
         "d0_income": 1.47,
         "d7_income": 0.0,
-        "d14_income": 1.75,
-        "d30_income": 1.75,
+        "d14_income": 1.79,
+        "d30_income": 1.79,
         "d90_income": 0.0,
-        "dn_income": 1.75
+        "dn_income": 1.79
       },
       "daily": [
         {
@@ -192498,8 +192627,8 @@
           "pull_uv": 6.0,
           "active_uv": 3.0,
           "new_uv": 0.0,
-          "d14_income": 1.75,
-          "dn_income": 1.75
+          "d14_income": 1.79,
+          "dn_income": 1.79
         },
         {
           "dt": "2026-11-26",
@@ -194191,10 +194320,10 @@
         "new_uv": 1.0,
         "d0_income": 1.8,
         "d7_income": 0.0,
-        "d14_income": 3.25,
-        "d30_income": 3.25,
+        "d14_income": 3.3,
+        "d30_income": 3.3,
         "d90_income": 0.0,
-        "dn_income": 3.25
+        "dn_income": 3.3
       },
       "daily": [
         {
@@ -194298,8 +194427,8 @@
           "pull_uv": 2.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.24,
-          "dn_income": 0.24
+          "d14_income": 0.29,
+          "dn_income": 0.29
         }
       ],
       "first_seen": "2026-11-06",
@@ -194685,7 +194814,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 29.0,
+        "pull_uv": 30.0,
         "active_uv": 2.0,
         "new_uv": 0.0,
         "d0_income": 0.2,
@@ -194719,10 +194848,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-09",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -194846,8 +194983,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 4.0,
-        "active_uv": 0.0,
+        "pull_uv": 5.0,
+        "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -194880,10 +195017,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -197256,15 +197401,15 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 88.0,
+        "pull_uv": 93.0,
         "active_uv": 20.0,
         "new_uv": 1.0,
         "d0_income": 10.84,
         "d7_income": 0.0,
-        "d14_income": 17.24,
-        "d30_income": 17.24,
+        "d14_income": 17.87,
+        "d30_income": 17.87,
         "d90_income": 0.0,
-        "dn_income": 17.24
+        "dn_income": 17.87
       },
       "daily": [
         {
@@ -197392,16 +197537,16 @@
           "pull_uv": 3.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 2.83,
-          "dn_income": 2.83
+          "d14_income": 3.42,
+          "dn_income": 3.42
         },
         {
           "dt": "2026-11-25",
           "pull_uv": 4.0,
           "active_uv": 1.0,
           "new_uv": 1.0,
-          "d14_income": 0.31,
-          "dn_income": 0.31
+          "d14_income": 0.35,
+          "dn_income": 0.35
         },
         {
           "dt": "2026-11-26",
@@ -197410,10 +197555,26 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 4.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -198983,10 +199144,10 @@
         "new_uv": 1.0,
         "d0_income": 14.89,
         "d7_income": 0.0,
-        "d14_income": 24.09,
-        "d30_income": 24.09,
+        "d14_income": 24.13,
+        "d30_income": 24.13,
         "d90_income": 0.0,
-        "dn_income": 24.09
+        "dn_income": 24.13
       },
       "daily": [
         {
@@ -199082,8 +199243,8 @@
           "pull_uv": 10.0,
           "active_uv": 5.0,
           "new_uv": 0.0,
-          "d14_income": 2.3,
-          "dn_income": 2.3
+          "d14_income": 2.32,
+          "dn_income": 2.32
         },
         {
           "dt": "2026-11-23",
@@ -199098,8 +199259,8 @@
           "pull_uv": 8.0,
           "active_uv": 3.0,
           "new_uv": 0.0,
-          "d14_income": 0.36,
-          "dn_income": 0.36
+          "d14_income": 0.38,
+          "dn_income": 0.38
         },
         {
           "dt": "2026-11-26",
@@ -199487,10 +199648,10 @@
         "new_uv": 0.0,
         "d0_income": 7.24,
         "d7_income": 0.0,
-        "d14_income": 13.75,
-        "d30_income": 13.75,
+        "d14_income": 14.39,
+        "d30_income": 14.39,
         "d90_income": 0.0,
-        "dn_income": 13.75
+        "dn_income": 14.39
       },
       "daily": [
         {
@@ -199522,8 +199683,8 @@
           "pull_uv": 1.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 8.86,
-          "dn_income": 8.86
+          "d14_income": 9.5,
+          "dn_income": 9.5
         },
         {
           "dt": "2026-11-23",
@@ -200364,10 +200525,10 @@
         "new_uv": 0.0,
         "d0_income": 0.59,
         "d7_income": 0.0,
-        "d14_income": 0.77,
-        "d30_income": 0.77,
+        "d14_income": 0.78,
+        "d30_income": 0.78,
         "d90_income": 0.0,
-        "dn_income": 0.77
+        "dn_income": 0.78
       },
       "daily": [
         {
@@ -200391,8 +200552,8 @@
           "pull_uv": 1.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.77,
-          "dn_income": 0.77
+          "d14_income": 0.78,
+          "dn_income": 0.78
         }
       ],
       "first_seen": "2026-11-13",
@@ -201157,10 +201318,10 @@
         "new_uv": 1.0,
         "d0_income": 13.24,
         "d7_income": 0.0,
-        "d14_income": 24.47,
-        "d30_income": 24.47,
+        "d14_income": 25.28,
+        "d30_income": 25.28,
         "d90_income": 0.0,
-        "dn_income": 24.47
+        "dn_income": 25.28
       },
       "daily": [
         {
@@ -201232,8 +201393,8 @@
           "pull_uv": 11.0,
           "active_uv": 5.0,
           "new_uv": 0.0,
-          "d14_income": 3.35,
-          "dn_income": 3.35
+          "d14_income": 3.36,
+          "dn_income": 3.36
         },
         {
           "dt": "2026-11-23",
@@ -201248,8 +201409,8 @@
           "pull_uv": 13.0,
           "active_uv": 6.0,
           "new_uv": 1.0,
-          "d14_income": 3.13,
-          "dn_income": 3.13
+          "d14_income": 3.93,
+          "dn_income": 3.93
         },
         {
           "dt": "2026-11-25",
@@ -201490,8 +201651,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 140.0,
-        "active_uv": 45.0,
+        "pull_uv": 141.0,
+        "active_uv": 46.0,
         "new_uv": 3.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -201596,10 +201757,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -201852,10 +202021,10 @@
         "new_uv": 0.0,
         "d0_income": 6.24,
         "d7_income": 0.0,
-        "d14_income": 7.57,
-        "d30_income": 7.57,
+        "d14_income": 8.14,
+        "d30_income": 8.14,
         "d90_income": 0.0,
-        "dn_income": 7.57
+        "dn_income": 8.14
       },
       "daily": [
         {
@@ -201919,16 +202088,16 @@
           "pull_uv": 3.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 1.04,
-          "dn_income": 1.04
+          "d14_income": 1.37,
+          "dn_income": 1.37
         },
         {
           "dt": "2026-11-24",
           "pull_uv": 1.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 1.08,
-          "dn_income": 1.08
+          "d14_income": 1.32,
+          "dn_income": 1.32
         },
         {
           "dt": "2026-11-25",
@@ -202185,7 +202354,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 6.0,
+        "pull_uv": 7.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -202211,10 +202380,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -203717,8 +203894,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 82.0,
-        "active_uv": 30.0,
+        "pull_uv": 84.0,
+        "active_uv": 31.0,
         "new_uv": 2.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -203775,10 +203952,26 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -203827,9 +204020,9 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 10.0,
-        "active_uv": 4.0,
-        "new_uv": 2.0,
+        "pull_uv": 12.0,
+        "active_uv": 6.0,
+        "new_uv": 3.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
         "d14_income": 0.0,
@@ -203869,10 +204062,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 2.0,
+          "active_uv": 2.0,
+          "new_uv": 1.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204136,7 +204337,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 55.0,
+        "pull_uv": 56.0,
         "active_uv": 18.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -204178,10 +204379,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204195,7 +204404,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 6.0,
+        "pull_uv": 7.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.14,
@@ -204221,10 +204430,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204289,7 +204506,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 21.0,
+        "pull_uv": 22.0,
         "active_uv": 0.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -204331,10 +204548,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204353,10 +204578,10 @@
         "new_uv": 0.0,
         "d0_income": 0.34,
         "d7_income": 0.0,
-        "d14_income": 0.52,
-        "d30_income": 0.52,
+        "d14_income": 0.55,
+        "d30_income": 0.55,
         "d90_income": 0.0,
-        "dn_income": 0.52
+        "dn_income": 0.55
       },
       "daily": [
         {
@@ -204372,8 +204597,8 @@
           "pull_uv": 4.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.52,
-          "dn_income": 0.52
+          "d14_income": 0.55,
+          "dn_income": 0.55
         }
       ],
       "first_seen": "2026-11-23",
@@ -204638,7 +204863,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 23.0,
+        "pull_uv": 25.0,
         "active_uv": 5.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -204672,10 +204897,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204724,7 +204957,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 13.0,
+        "pull_uv": 15.0,
         "active_uv": 0.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -204750,10 +204983,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204818,7 +205059,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 3.0,
+        "pull_uv": 4.0,
         "active_uv": 0.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
@@ -204836,10 +205077,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -204858,10 +205107,10 @@
         "new_uv": 0.0,
         "d0_income": 0.67,
         "d7_income": 0.0,
-        "d14_income": 1.03,
-        "d30_income": 1.03,
+        "d14_income": 1.08,
+        "d30_income": 1.08,
         "d90_income": 0.0,
-        "dn_income": 1.03
+        "dn_income": 1.08
       },
       "daily": [
         {
@@ -204877,8 +205126,8 @@
           "pull_uv": 5.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 1.0,
-          "dn_income": 1.0
+          "d14_income": 1.05,
+          "dn_income": 1.05
         },
         {
           "dt": "2026-11-26",
@@ -205065,10 +205314,10 @@
         "new_uv": 0.0,
         "d0_income": 0.64,
         "d7_income": 0.0,
-        "d14_income": 1.13,
-        "d30_income": 1.13,
+        "d14_income": 1.17,
+        "d30_income": 1.17,
         "d90_income": 0.0,
-        "dn_income": 1.13
+        "dn_income": 1.17
       },
       "daily": [
         {
@@ -205076,8 +205325,8 @@
           "pull_uv": 7.0,
           "active_uv": 3.0,
           "new_uv": 0.0,
-          "d14_income": 1.0,
-          "dn_income": 1.0
+          "d14_income": 1.04,
+          "dn_income": 1.04
         },
         {
           "dt": "2026-11-25",
@@ -205111,7 +205360,7 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 4.0,
+        "pull_uv": 5.0,
         "active_uv": 1.0,
         "new_uv": 0.0,
         "d0_income": 0.11,
@@ -205140,7 +205389,7 @@
         },
         {
           "dt": "2026-11-27",
-          "pull_uv": 1.0,
+          "pull_uv": 2.0,
           "active_uv": 0.0,
           "new_uv": 0.0,
           "d14_income": 0.0,
@@ -205167,10 +205416,10 @@
         "new_uv": 0.0,
         "d0_income": 0.14,
         "d7_income": 0.0,
-        "d14_income": 0.21,
-        "d30_income": 0.21,
+        "d14_income": 0.22,
+        "d30_income": 0.22,
         "d90_income": 0.0,
-        "dn_income": 0.21
+        "dn_income": 0.22
       },
       "daily": [
         {
@@ -205178,8 +205427,8 @@
           "pull_uv": 1.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.21,
-          "dn_income": 0.21
+          "d14_income": 0.22,
+          "dn_income": 0.22
         },
         {
           "dt": "2026-11-25",
@@ -205253,10 +205502,10 @@
         "new_uv": 0.0,
         "d0_income": 3.33,
         "d7_income": 0.0,
-        "d14_income": 3.63,
-        "d30_income": 3.63,
+        "d14_income": 3.84,
+        "d30_income": 3.84,
         "d90_income": 0.0,
-        "dn_income": 3.63
+        "dn_income": 3.84
       },
       "daily": [
         {
@@ -205272,8 +205521,8 @@
           "pull_uv": 5.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 3.63,
-          "dn_income": 3.63
+          "d14_income": 3.84,
+          "dn_income": 3.84
         }
       ],
       "first_seen": "2026-11-24",
@@ -205326,15 +205575,15 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 21.0,
+        "pull_uv": 27.0,
         "active_uv": 5.0,
         "new_uv": 0.0,
         "d0_income": 2.21,
         "d7_income": 0.0,
-        "d14_income": 2.62,
-        "d30_income": 2.62,
+        "d14_income": 3.01,
+        "d30_income": 3.01,
         "d90_income": 0.0,
-        "dn_income": 2.62
+        "dn_income": 3.01
       },
       "daily": [
         {
@@ -205342,28 +205591,36 @@
           "pull_uv": 6.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 2.05,
-          "dn_income": 2.05
+          "d14_income": 2.2,
+          "dn_income": 2.2
         },
         {
           "dt": "2026-11-25",
           "pull_uv": 9.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 0.11,
-          "dn_income": 0.11
+          "d14_income": 0.14,
+          "dn_income": 0.14
         },
         {
           "dt": "2026-11-26",
           "pull_uv": 6.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.46,
-          "dn_income": 0.46
+          "d14_income": 0.67,
+          "dn_income": 0.67
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 6.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -205377,15 +205634,15 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 11.0,
+        "pull_uv": 15.0,
         "active_uv": 4.0,
         "new_uv": 0.0,
         "d0_income": 0.55,
         "d7_income": 0.0,
-        "d14_income": 0.68,
-        "d30_income": 0.68,
+        "d14_income": 1.21,
+        "d30_income": 1.21,
         "d90_income": 0.0,
-        "dn_income": 0.68
+        "dn_income": 1.21
       },
       "daily": [
         {
@@ -205393,16 +205650,16 @@
           "pull_uv": 1.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.11,
-          "dn_income": 0.11
+          "d14_income": 0.12,
+          "dn_income": 0.12
         },
         {
           "dt": "2026-11-25",
           "pull_uv": 7.0,
           "active_uv": 3.0,
           "new_uv": 0.0,
-          "d14_income": 0.57,
-          "dn_income": 0.57
+          "d14_income": 1.09,
+          "dn_income": 1.09
         },
         {
           "dt": "2026-11-26",
@@ -205411,10 +205668,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 4.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -205428,8 +205693,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 11.0,
-        "active_uv": 3.0,
+        "pull_uv": 13.0,
+        "active_uv": 4.0,
         "new_uv": 0.0,
         "d0_income": 0.61,
         "d7_income": 0.0,
@@ -205454,10 +205719,18 @@
           "new_uv": 0.0,
           "d14_income": 0.4,
           "dn_income": 0.4
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -205476,10 +205749,10 @@
         "new_uv": 0.0,
         "d0_income": 0.4,
         "d7_income": 0.0,
-        "d14_income": 0.54,
-        "d30_income": 0.54,
+        "d14_income": 0.81,
+        "d30_income": 0.81,
         "d90_income": 0.0,
-        "dn_income": 0.54
+        "dn_income": 0.81
       },
       "daily": [
         {
@@ -205495,8 +205768,8 @@
           "pull_uv": 3.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 0.54,
-          "dn_income": 0.54
+          "d14_income": 0.81,
+          "dn_income": 0.81
         }
       ],
       "first_seen": "2026-11-24",
@@ -205597,10 +205870,10 @@
         "new_uv": 0.0,
         "d0_income": 0.01,
         "d7_income": 0.0,
-        "d14_income": 0.07,
-        "d30_income": 0.07,
+        "d14_income": 0.2,
+        "d30_income": 0.2,
         "d90_income": 0.0,
-        "dn_income": 0.07
+        "dn_income": 0.2
       },
       "daily": [
         {
@@ -205608,8 +205881,8 @@
           "pull_uv": 2.0,
           "active_uv": 1.0,
           "new_uv": 0.0,
-          "d14_income": 0.07,
-          "dn_income": 0.07
+          "d14_income": 0.2,
+          "dn_income": 0.2
         }
       ],
       "first_seen": "2026-11-25",
@@ -205753,10 +206026,10 @@
         "new_uv": 0.0,
         "d0_income": 0.62,
         "d7_income": 0.0,
-        "d14_income": 0.82,
-        "d30_income": 0.82,
+        "d14_income": 0.9,
+        "d30_income": 0.9,
         "d90_income": 0.0,
-        "dn_income": 0.82
+        "dn_income": 0.9
       },
       "daily": [
         {
@@ -205764,8 +206037,8 @@
           "pull_uv": 3.0,
           "active_uv": 2.0,
           "new_uv": 0.0,
-          "d14_income": 0.82,
-          "dn_income": 0.82
+          "d14_income": 0.9,
+          "dn_income": 0.9
         }
       ],
       "first_seen": "2026-11-25",
@@ -205974,8 +206247,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 20.0,
-        "active_uv": 9.0,
+        "pull_uv": 27.0,
+        "active_uv": 13.0,
         "new_uv": 1.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -205992,10 +206265,18 @@
           "new_uv": 1.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 7.0,
+          "active_uv": 4.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-27",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -206009,8 +206290,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 15.0,
-        "active_uv": 8.0,
+        "pull_uv": 18.0,
+        "active_uv": 10.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -206030,8 +206311,8 @@
         },
         {
           "dt": "2026-11-27",
-          "pull_uv": 3.0,
-          "active_uv": 1.0,
+          "pull_uv": 6.0,
+          "active_uv": 3.0,
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
@@ -206122,8 +206403,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 3.0,
-        "active_uv": 0.0,
+        "pull_uv": 8.0,
+        "active_uv": 3.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -206143,15 +206424,23 @@
         },
         {
           "dt": "2026-11-27",
+          "pull_uv": 5.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
           "pull_uv": 1.0,
-          "active_uv": 0.0,
+          "active_uv": 1.0,
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -206165,8 +206454,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 55.0,
-        "active_uv": 28.0,
+        "pull_uv": 96.0,
+        "active_uv": 57.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -206186,15 +206475,23 @@
         },
         {
           "dt": "2026-11-27",
-          "pull_uv": 4.0,
-          "active_uv": 3.0,
+          "pull_uv": 44.0,
+          "active_uv": 31.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -206278,8 +206575,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 7.0,
-        "active_uv": 0.0,
+        "pull_uv": 10.0,
+        "active_uv": 2.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -206296,10 +206593,18 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 3.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -206313,8 +206618,8 @@
       "book_name": null,
       "book_id": null,
       "stats": {
-        "pull_uv": 7.0,
-        "active_uv": 3.0,
+        "pull_uv": 13.0,
+        "active_uv": 8.0,
         "new_uv": 0.0,
         "d0_income": 0.0,
         "d7_income": 0.0,
@@ -206331,10 +206636,551 @@
           "new_uv": 0.0,
           "d14_income": 0.0,
           "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 6.0,
+          "active_uv": 5.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6ae9d4a58e6be5f82bf15f41": {
+      "ad_id": "6ae9d4a58e6be5f82bf15f41",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
         }
       ],
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6af316b0a92b0a36857ae278": {
+      "ad_id": "6af316b0a92b0a36857ae278",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6af6ddfedc14d52bd3d5f6d6": {
+      "ad_id": "6af6ddfedc14d52bd3d5f6d6",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 18.0,
+        "active_uv": 11.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 17.0,
+          "active_uv": 10.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        },
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b05015de128f5f8f8bd7809": {
+      "ad_id": "6b05015de128f5f8f8bd7809",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 7.0,
+        "active_uv": 2.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 7.0,
+          "active_uv": 2.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b053cdd9d2ba53ab7c439f9": {
+      "ad_id": "6b053cdd9d2ba53ab7c439f9",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b053cddc170c8d7d203f1f7": {
+      "ad_id": "6b053cddc170c8d7d203f1f7",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 2.0,
+        "active_uv": 1.0,
+        "new_uv": 1.0,
+        "d0_income": 0.01,
+        "d7_income": 0.0,
+        "d14_income": 0.01,
+        "d30_income": 0.01,
+        "d90_income": 0.0,
+        "dn_income": 0.01
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 2.0,
+          "active_uv": 1.0,
+          "new_uv": 1.0,
+          "d14_income": 0.01,
+          "dn_income": 0.01
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b053ce02530f57b4c76ec3c": {
+      "ad_id": "6b053ce02530f57b4c76ec3c",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b053ce9de5fcfdb93a61720": {
+      "ad_id": "6b053ce9de5fcfdb93a61720",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b056d7c1c3396ac6e279b5a": {
+      "ad_id": "6b056d7c1c3396ac6e279b5a",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 1.0,
+        "new_uv": 1.0,
+        "d0_income": 0.12,
+        "d7_income": 0.0,
+        "d14_income": 0.12,
+        "d30_income": 0.12,
+        "d90_income": 0.0,
+        "dn_income": 0.12
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 1.0,
+          "d14_income": 0.12,
+          "dn_income": 0.12
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "6b06909174387b51684be972": {
+      "ad_id": "6b06909174387b51684be972",
+      "media_source": "link",
+      "channel": "link",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-27",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-11-27",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "45013": {
+      "ad_id": "45013",
+      "media_source": "code",
+      "channel": "code",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 12.0,
+        "active_uv": 10.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 12.0,
+          "active_uv": 10.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "45014": {
+      "ad_id": "45014",
+      "media_source": "code",
+      "channel": "code",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 1.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "45020": {
+      "ad_id": "45020",
+      "media_source": "code",
+      "channel": "code",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 1.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "45022": {
+      "ad_id": "45022",
+      "media_source": "code",
+      "channel": "code",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 1.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 1.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "source_mix": {
+        "codefunnel": 100.0
+      }
+    },
+    "5402": {
+      "ad_id": "5402",
+      "media_source": "code",
+      "channel": "code",
+      "username": null,
+      "username_canon": null,
+      "book_name": null,
+      "book_id": null,
+      "stats": {
+        "pull_uv": 1.0,
+        "active_uv": 0.0,
+        "new_uv": 0.0,
+        "d0_income": 0.0,
+        "d7_income": 0.0,
+        "d14_income": 0.0,
+        "d30_income": 0.0,
+        "d90_income": 0.0,
+        "dn_income": 0.0
+      },
+      "daily": [
+        {
+          "dt": "2026-11-28",
+          "pull_uv": 1.0,
+          "active_uv": 0.0,
+          "new_uv": 0.0,
+          "d14_income": 0.0,
+          "dn_income": 0.0
+        }
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
       "source_mix": {
         "codefunnel": 100.0
       }
@@ -207471,7 +208317,7 @@
     },
     "英语": {
       "display_name": "英语",
-      "total_uv": 20509.0,
+      "total_uv": 20512.0,
       "total_new": 349.0,
       "total_dn": 3868.95,
       "link_count": 52,
@@ -207486,7 +208332,7 @@
             "5101",
             "6a4e04cba81606e7f26b5b21"
           ],
-          "uv": 2143.0,
+          "uv": 2145.0,
           "new": 111.0,
           "dn": 853.46
         },
@@ -207703,7 +208549,7 @@
           "ad_ids": [
             "6a2969bd4545c263067d68ff"
           ],
-          "uv": 355.0,
+          "uv": 356.0,
           "new": 2.0,
           "dn": 37.51
         },
